@@ -3,6 +3,7 @@ Welcome to the GPisMap wiki!
 # Basics
 
 Update functions
+
 $$
 \begin{aligned}
 \bar{f}_{*} &=\mathbf{k}_{*}^{\top}\left(K+K_{x}\right)^{-1} \mathbf{y} \\
